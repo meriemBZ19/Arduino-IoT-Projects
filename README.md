@@ -175,8 +175,7 @@ Through these six practical exercises, this project provided experience in:
 
 ## Contributors
 
-**Meriem Boudebza**
-
+**Meriem Boudebza** BSc Computer Science (AI), SEGi University / University of Hertfordshire
 **Ayesha Shakoor**
 
 Bachelor of Computer Science  
